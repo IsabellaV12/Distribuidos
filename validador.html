@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Validador de Bicicletas</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="blockchain.js" defer></script>
+</head>
+<body>
+    <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="site-brand">
+        <div class="logo">BiciGo</div>
+      </a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="devolucion.html">Devolución</a></li>
+          <li><a href="validador.html">Validador</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="container">
+    <h2>Validador de Bicicletas</h2>
+    <form id="formValidador" onsubmit="validarBicicleta(event)">
+      <label for="bikeId">ID de Bicicleta:</label>
+      <input type="number" id="bikeId" required>
+      <button type="submit" class="btn">Ver Trazabilidad</button>
+    </form>
+
+    <div id="resultados" class="resultados">
+      <!-- Aquí se mostrará la tabla con la trazabilidad -->
+    </div>
+
+    <a href="index.html" class="btn">Volver</a>
+  </div>
+</body>
+</html>

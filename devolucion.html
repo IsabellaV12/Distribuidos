@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Devolución de Bicicleta</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="blockchain.js" defer></script>
+</head>
+<body>
+    <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="site-brand">
+        <div class="logo">BiciGo</div>
+      </a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="devolucion.html">Devolución</a></li>
+          <li><a href="validador.html">Validador</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="container">
+    <h2>Formulario de Devolución</h2>
+    <form id="formDevolucion" onsubmit="registrarDevolucion(event)">
+      <label for="bikeId">ID de Bicicleta:</label>
+      <input type="number" id="bikeId" required>
+
+      <label for="fotoUsuarioFin">Foto del Usuario (devolución):</label>
+      <input type="file" id="fotoUsuarioFin" accept="image/*" required>
+
+      <label for="fotoBicicletaFin">Foto de la Bicicleta (devolución):</label>
+      <input type="file" id="fotoBicicletaFin" accept="image/*" required>
+
+
+
+      <button type="submit" class="btn">Registrar Devolución</button>
+    </form>
+    <div id="mensaje"></div>
+    <a href="index.html" class="btn">Volver</a>
+  </div>
+</body>
+</html>
+

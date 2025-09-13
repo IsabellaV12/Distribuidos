@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BiciGo - Préstamo de Bicicletas</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+      <!-- Favicons -->
+  <link href="imagenes/logo.png" rel="icon" />
+</head>
+<body class="index-page">
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="site-brand">
+       <img src="imagenes/logo.png" alt="BiciGo Logo" />
+        <div class="logo">BiciGo</div>
+      </a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#about">Acerca de</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>Renta bicicletas de manera segura y confiable</h1>
+          <p class="hero-subtitle">
+            Experimenta la libertad de moverte por el parque con nuestro sistema de préstamo 
+            de bicicletas respaldado por tecnología blockchain para máxima seguridad.
+          </p>
+          <div class="hero-buttons">
+            <a href="prestamo.html" class="btn-primary">Rentar ahora</a>
+            <a href="#servicios" class="btn-secondary">Ver servicios</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="bike-illustration">
+            <div class="bike-circle"></div>
+            <div class="bike-icon">
+              <img src="imagenes/bicicleta.png" alt="Bicicleta" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS SECTION -->
+  <section id="servicios" class="services-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Nuestros Servicios</h2>
+        <p class="section-subtitle">Todo lo que necesitas para una experiencia de ciclismo perfecta</p>
+      </div>
+
+      <div class="service-cards">
+        <div class="service-card">
+          <div class="card-icon">
+            <div class="icon-bg rental"></div>
+            <i class="fas fa-bicycle icon"></i>
+          </div>
+          <div class="card-content">
+            <h3>Renta de Bicicleta</h3>
+            <p>Registra un préstamo con verificación fotográfica del usuario y la bicicleta. Sistema seguro con ID único generado automáticamente.</p>
+            <a href="prestamo.html" class="card-btn">Rentar bicicleta →</a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon">
+            <div class="icon-bg return"></div>
+            <i class="fas fa-sync-alt icon"></i>
+          </div>
+          <div class="card-content">
+            <h3>Devolución de Bicicleta</h3>
+            <p>Proceso automático de devolución que compara hashes fotográficos y calcula reembolsos de manera transparente y confiable.</p>
+            <a href="devolucion.html" class="card-btn">Devolver bicicleta →</a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon">
+            <div class="icon-bg validation"></div>
+            <i class="fas fa-search icon"></i>
+          </div>
+          <div class="card-content">
+            <h3>Validación de Bicicleta</h3>
+            <p>Rastrea el historial completo de cualquier bicicleta. Visualiza toda la trazabilidad de préstamos y devoluciones registradas.</p>
+            <a href="validador.html" class="card-btn">Validar trazabilidad →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text">
+          <h2>Tecnología Blockchain para máxima confianza</h2>
+          <p>
+            BiciGo es un sistema académico innovador que demuestra el poder del 
+            <strong>blockchain</strong> en aplicaciones del mundo real. Cada transacción 
+            queda registrada de manera inmutable, garantizando transparencia total en 
+            el proceso de préstamo y devolución.
+          </p>
+          <div class="features-list">
+            <div class="feature-item">
+              <span class="feature-icon">✓</span>
+              <span>Verificación fotográfica automática</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✓</span>
+              <span>Trazabilidad completa e inmutable</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✓</span>
+              <span>Cálculo automático de reembolsos</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✓</span>
+              <span>Seguridad blockchain</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="blockchain-illustration">
+            <div class="block">
+              <div class="block-header"></div>
+              <div class="block-content"></div>
+            </div>
+            <div class="block">
+              <div class="block-header"></div>
+              <div class="block-content"></div>
+            </div>
+            <div class="block">
+              <div class="block-header"></div>
+              <div class="block-content"></div>
+            </div>
+            <div class="connection-line"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="logo">BiciGo</div>
+        <p>Proyecto académico • Blockchain para todos</p>
+      </div>
+      <div class="footer-copy">
+        © 2025 BiciGo. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
